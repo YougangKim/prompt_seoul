@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-Food Lens | 2026 서울관광 프롬프톤 포트폴리오</title>
+<style>
+  @page { size: A4 portrait; margin: 12mm 13mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9eef0; color: #152a2e; font: 10pt/1.45 'Malgun Gothic', 'Noto Sans KR', sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  .sheet { width: min(210mm, 100%); margin: 12mm auto; padding: 12mm 13mm; background: white; }
+  h1, h2, h3, p, figure { margin: 0; }
+  h1 { margin: 1mm 0 2mm; font-size: 29pt; line-height: 1.1; letter-spacing: -.045em; }
+  h2 { margin: 0 0 2mm; font-size: 20pt; line-height: 1.2; letter-spacing: -.035em; }
+  h3 { margin: 3.5mm 0 1.5mm; font-size: 11pt; line-height: 1.3; }
+  p + p { margin-top: 1.5mm; }
+  .kicker { margin-bottom: 2mm; color: #126355; font-size: 9pt; font-weight: 700; }
+  .lead { max-width: 166mm; font-size: 12pt; line-height: 1.45; }
+  .note, figcaption, .credits { color: #3e555b; font-size: 8.5pt; line-height: 1.4; }
+  .gap { margin-top: 3mm; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5mm; }
+  .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card { padding: 2.6mm; border: 1px solid #c5d9d4; border-radius: 2mm; background: #f1f8f5; }
+  .card p { font-size: 9pt; }
+  .value { display: block; margin-bottom: .8mm; color: #07574b; font-size: 16pt; line-height: 1.15; }
+  .callout { padding: 2.2mm 2.8mm; border-left: 1mm solid #126355; background: #f1f8f5; font-size: 9pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.32; }
+  th, td { padding: 1.4mm 1.7mm; border-bottom: 1px solid #d7e1e2; text-align: left; vertical-align: top; }
+  th { background: #edf4f1; }
+  .status { width: 26mm; color: #07574b; font-weight: 700; }
+  .pending { color: #795020; }
+  .number { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  figure img { display: block; width: 100%; height: var(--image-height, 34mm); object-fit: contain; object-position: center; background: #f0f4f5; border-radius: 1mm; }
+  figcaption { margin-top: .8mm; }
+  .hero-pair { --image-height: 62mm; }
+  .architecture { --image-height: 63mm; }
+  .architecture img { background: #152a2e; }
+  .compact { --image-height: 32mm; }
+  .ocr { --image-height: 40mm; }
+  .charts { --image-height: 41mm; }
+  .wide-chart { max-width: 126mm; margin: 2mm auto 0; --image-height: 43mm; }
+  .flow { display: grid; grid-template-columns: minmax(0, 1fr) 5mm minmax(0, 1fr) 5mm minmax(0, 1fr) 5mm minmax(0, 1fr); gap: 1mm; align-items: stretch; margin-top: 2mm; }
+  .flow .card { padding: 2mm; font-size: 9pt; }
+  .arrow { align-self: center; text-align: center; color: #126355; font-weight: 700; }
+  .mock { padding: 2.2mm; border: 1px solid #b9ccca; border-radius: 3mm; background: #f5f8f8; }
+  .mock p { font-size: 8.5pt; }
+  .mock-ui { margin-top: 1.4mm; padding: 1.4mm; border: 1px solid #d1dfde; border-radius: 1.2mm; background: #fff; }
+  .mock-title { color: #07574b; font-size: 9pt; }
+  .tag { display: inline-block; margin: .5mm .4mm .5mm 0; padding: .35mm 1mm; border-radius: 1mm; background: #e1f1eb; }
+  .credits { padding-left: 4.7mm; margin: 1mm 0 0; }
+  .credits li + li { margin-top: .7mm; }
+  a { color: #07574b; text-underline-offset: .15em; }
+  figure, table, tr, .flow, .mock, .card, .callout { break-inside: avoid; page-break-inside: avoid; }
+  h2, h3 { break-after: avoid; page-break-after: avoid; }
+  @media screen and (max-width: 620px) {
+    .sheet { margin: 0 auto 5mm; padding: 6mm; }
+    .three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .flow { grid-template-columns: 1fr; }
+    .arrow { rotate: 90deg; }
+  }
+  @media print {
+    body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sheet { width: auto; margin: 0; padding: 0; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="sheet" aria-labelledby="title">
+    <p class="kicker">2026 서울관광 프롬프톤 Track 1 · 예선 포트폴리오</p>
+    <h1 id="title">K-Food Lens</h1>
+    <p class="lead">서울을 방문한 외국인 관광객이 진열대 사진으로 한국 간편식을 발견하고, 맛과 원재료를 확인해 자신의 취향과 비건·할랄·알레르기 조건에 맞춰 고르도록 돕습니다.</p>
+
+    <div class="grid three gap">
+      <div class="card"><strong class="value">88~95%</strong><p>국내 사진 3장의 필수 상품 탐지율입니다. 이름과 위치가 맞은 예측은 68~79%였습니다.</p></div>
+      <div class="card"><strong class="value">1종 확인</strong><p>새우깡 180g 바코드를 공식 원재료와 알레르기 정보에 연결했습니다.</p></div>
+      <div class="card"><strong class="value">‘원유’ 누락</strong><p>성분 사전이 ‘원유’를 우유 성분으로 찾지 못했습니다. 식이 대조는 부분 검증입니다.</p></div>
+    </div>
+
+    <h3>간식·안주 진열대에서 필수 상품 21개 중 20개 발견</h3>
+    <div class="grid hero-pair">
+      <figure>
+        <img src="images/kr_snack_gt.jpg" alt="간식·안주 진열대에서 사람이 그린 필수와 선택 정답 상자">
+        <figcaption><strong>사람 판독 정답.</strong> 초록은 필수, 주황은 선택입니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/shelf_snack_gemini_tiles.jpg" alt="같은 진열대의 Gemini 4분할 탐지에서 일치와 오류를 표시한 결과">
+        <figcaption><strong>Gemini 3.5 Flash-Lite 4분할.</strong> 초록은 일치, 주황은 이름 오류, 빨강은 정답에 없는 위치입니다.</figcaption>
+      </figure>
+    </div>
+    <p class="callout gap">국내 사진은 2020년 원주 매장 1곳에서 촬영했고, 정답 상자는 한 사람이 대략 그렸습니다. 국내 3장 모두 계획한 정밀도 80%에 미달했습니다. 설계에서는 사진으로 후보를 찾고, 상품명과 맛을 대조한 뒤 목록에 표시합니다.</p>
+
+    <h3>기능별 실행 상태</h3>
+    <table aria-label="사전 기능 검증 상태">
+      <thead><tr><th scope="col">항목</th><th scope="col">상태</th><th scope="col">실행 근거</th></tr></thead>
+      <tbody>
+        <tr><td>V1 진열대 탐지</td><td class="status">부분</td><td>여러 상품의 후보를 찾았습니다. 정확한 자동 목록화는 검증을 통과하지 못했습니다.</td></tr>
+        <tr><td>V2 바코드 공식 조회</td><td class="status">검증됨 · 1종</td><td>새우깡 180g의 공식 원재료·알레르기 정보를 확인했습니다.</td></tr>
+        <tr><td>V3 쉬운 원재료 설명</td><td class="status">부분</td><td>4개 언어 설명을 생성했습니다. 여러 상품에 대한 원문 대조는 남았습니다.</td></tr>
+        <tr><td>V4 식이 질문·대조</td><td class="status">부분</td><td>직접 표기된 성분을 찾았고, ‘원유’ 누락을 발견했습니다.</td></tr>
+        <tr><td>V5 맞춤 추천</td><td class="status">부분</td><td>후보 30개를 필터링했습니다. 남은 후보의 최신 포장 확인이 필요합니다.</td></tr>
+        <tr><td>V6 인기 상품</td><td class="status pending">미실행</td><td>판매 순위·집계 시점·출시 정보의 실제 연동 시험은 미실행입니다.</td></tr>
+      </tbody>
+    </table>
+    <p class="note gap">예선 자료는 기획·설계와 개별 검증 결과로 구성했습니다. 전체 서비스 연동은 미실행입니다. 저장소에는 서비스 코드와 실험 스크립트를 포함하지 않습니다. 핵심 기능과 코드는 2026년 12월 11~12일 본선 현장에서 개발합니다. <a href="https://prompt2026.sto.or.kr/">대회 공식 사이트</a></p>
+  </section>
+
+  <section class="sheet" aria-labelledby="experience">
+    <p class="kicker">서비스 설계</p>
+    <h2 id="experience">한강에 가기 전, 먹을 것을 고릅니다</h2>
+    <p>관광객은 편의점 진열대를 찍고 확인된 상품의 맛과 식이 경고를 선택한 언어로 봅니다. 제한 성분이 확인되면 조건에 맞는 근거가 있는 대안을 찾습니다. 식이 조건을 입력하지 않은 관광객도 처음 보는 간식이 와사비 맛인지 살펴볼 수 있습니다.</p>
+
+    <h3>모바일 화면 시안</h3>
+    <p class="note">아래는 계획한 화면과 문구의 예시입니다.</p>
+    <div class="grid three gap">
+      <article class="mock">
+        <strong class="mock-title">언어와 둘러보기</strong>
+        <div class="mock-ui"><p>언어 선택</p><p><span class="tag">English</span> <span class="tag">日本語</span></p></div>
+        <div class="mock-ui"><p><strong>한강 간편식</strong></p><p>여행 테마 둘러보기</p></div>
+        <div class="mock-ui"><p>진열대 촬영 · 맞춤 추천</p></div>
+      </article>
+      <article class="mock">
+        <strong class="mock-title">맞춤 추천</strong>
+        <div class="mock-ui"><p>방문 장소와 취향</p><p>선택하거나 건너뛰기</p></div>
+        <div class="mock-ui"><p>식이 조건 · 복수 선택</p><p><span class="tag">비건</span> <span class="tag">할랄</span> <span class="tag">알레르기</span></p></div>
+        <div class="mock-ui"><p>선택한 조건에 필요한 질문 보기</p></div>
+      </article>
+      <article class="mock">
+        <strong class="mock-title">진열대 결과</strong>
+        <div class="mock-ui"><p><strong>확인된 상품</strong></p><p>상품명 · 맛 · 공식 출처</p></div>
+        <div class="mock-ui"><p>경고 문구 예시</p><p><span class="tag">우유</span> <span class="tag">정보 부족</span></p></div>
+        <div class="mock-ui"><p>궁금한 상품은 바코드로 확인</p></div>
+      </article>
+    </div>
+
+    <h3>촬영부터 표시까지</h3>
+    <div class="flow" aria-label="계획한 상품 식별과 식이 확인 흐름">
+      <div class="card"><strong>촬영</strong><br>진열대에서 상품 영역을 찾습니다.</div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="card"><strong>대조</strong><br>포장 이미지와 글자로 상품명·맛을 확인합니다.</div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="card"><strong>공식 조회</strong><br>원재료·알레르기·인증 근거를 확인합니다.</div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="card"><strong>결과 표시</strong><br>선택 언어로 맛·경고·추천 근거를 보여 줍니다.</div>
+    </div>
+    <div class="grid gap">
+      <p class="callout"><strong>상품이나 맛이 불확실할 때</strong><br>재촬영이나 개별 바코드 확인을 안내합니다.</p>
+      <p class="callout"><strong>제한 성분이 있거나 자료가 부족할 때</strong><br>사진 목록에는 각각의 경고를 표시하고 맞춤 추천에서는 제외합니다.</p>
+    </div>
+
+    <h3>시스템 아키텍처</h3>
+    <figure class="architecture">
+      <img src="images/architecture.png" alt="관광객 모바일 웹이 상품 식별과 개인화 모듈을 거쳐 공식 데이터를 조회하고, 식이 조건 검증과 추천을 다국어로 제공하는 설계">
+      <figcaption>상품 식별과 개인화가 공식 자료 조회로 모입니다. 규칙이 식이 상태를 정하고, AI는 확인된 사실의 설명과 번역을 맡습니다. 할랄 인증은 공식 인증 자료에서 확인합니다. <a href="https://www.data.go.kr/data/15033307/openapi.do">HACCP 포장지표기정보 API</a></figcaption>
+    </figure>
+    <p class="note gap">오기와 K-Food Label도 포장식품 성분을 보여 줍니다. 이 기획은 한 장의 진열대 사진에서 여러 상품의 맛과 경고를 함께 보고, 여행 상황에 맞춰 고르는 경험에 초점을 둡니다. <a href="https://gapjigi.com/scan/en/">오기</a> · <a href="https://kfoodlabel.com/about/">K-Food Label</a></p>
+  </section>
+
+  <section class="sheet" aria-labelledby="shelves">
+    <p class="kicker">검증 그림 · 진열대 사진</p>
+    <h2 id="shelves">상품 후보를 찾았고, 위치와 이름에 오류가 남았습니다</h2>
+    <p>Gemini 3.5 Flash-Lite로 사진을 4분할해 시험했습니다. 상품명 핵심 글자가 맞고 예측 상자 중심이 정답 상자 안에 들면 일치로 채점했습니다.</p>
+    <table class="gap" aria-label="진열대 네 장의 4분할 탐지 성능">
+      <thead><tr><th scope="col">사진</th><th scope="col" class="number">필수 상품 수</th><th scope="col" class="number">필수 재현율</th><th scope="col" class="number">정밀도</th></tr></thead>
+      <tbody>
+        <tr><td>국내 간식·안주</td><td class="number">21</td><td class="number">95%</td><td class="number">76%</td></tr>
+        <tr><td>국내 음료</td><td class="number">51</td><td class="number">88%</td><td class="number">79%</td></tr>
+        <tr><td>국내 껌·캔디</td><td class="number">32</td><td class="number">94%</td><td class="number">68%</td></tr>
+        <tr><td>중국 마트 라면</td><td class="number">15</td><td class="number">87%</td><td class="number">59%</td></tr>
+      </tbody>
+    </table>
+    <p class="note gap">필수 재현율은 필수 상품 중 찾은 비율입니다. 정밀도는 전체 예측 중 이름과 위치가 모두 맞은 비율입니다.</p>
+
+    <h3>사람 정답과 4분할 탐지 비교</h3>
+    <div class="grid compact">
+      <figure><img src="images/kr_drink_gt.jpg" alt="음료 냉장 진열대의 사람 판독 정답"><figcaption>음료 · 정답</figcaption></figure>
+      <figure><img src="images/shelf_drink_gemini_tiles.jpg" alt="음료 냉장 진열대 4분할 탐지"><figcaption>음료 · 4분할로 필수 재현율이 57%에서 88%로 높아졌습니다.</figcaption></figure>
+      <figure><img src="images/kr_gum_gt.jpg" alt="껌과 캔디 진열대의 사람 판독 정답"><figcaption>껌·캔디 · 정답</figcaption></figure>
+      <figure><img src="images/shelf_gum_gemini_tiles.jpg" alt="껌과 캔디 진열대 4분할 탐지"><figcaption>껌·캔디 · 필수 재현율은 94%, 정밀도는 68%였습니다.</figcaption></figure>
+      <figure><img src="images/shelf_gt.jpg" alt="중국 마트 라면 진열대의 사람 판독 정답"><figcaption>중국 마트 라면 · 정답</figcaption></figure>
+      <figure><img src="images/shelf_gemini_tiles.jpg" alt="중국 마트 라면 진열대 4분할 탐지"><figcaption>중국 마트 라면 · 필수 15개 중 13개를 찾았습니다.</figcaption></figure>
+    </div>
+
+    <h3>실패 사례</h3>
+    <div class="grid compact">
+      <figure><img src="images/shelf_drink_codex_full.jpg" alt="Codex 음료 진열대 결과에서 세로로 밀린 상자"><figcaption><strong>Codex 전체 1회.</strong> 음료 상자가 세로로 한 칸가량 밀렸습니다. 위치를 포함한 재현율은 16%였습니다.</figcaption></figure>
+      <figure><img src="images/shelf_gum_gvision_text.jpg" alt="Google Vision이 껌과 캔디 포장에서 찾은 글자 위치"><figcaption><strong>Google Vision.</strong> 껌·캔디 포장의 글자 위치를 찾았습니다. 글자 상자는 상품 영역과 크기와 위치가 다릅니다.</figcaption></figure>
+    </div>
+    <p class="callout gap"><strong>서울 재시험 계획.</strong> 라면을 포함한 사진 최소 30장을 두 사람이 독립 판독합니다. 필수 재현율 80% 이상, 정밀도 80% 이상, 상품명·맛 정확도 90% 이상을 동시에 목표로 합니다.</p>
+  </section>
+
+  <section class="sheet" aria-labelledby="labels">
+    <p class="kicker">검증 그림 · 바코드, 라벨, 상품 위치</p>
+    <h2 id="labels">사진으로 찾고, 공식 자료로 확인합니다</h2>
+    <p class="callout">새우깡 180g의 바코드 <strong>8801043026529</strong>를 식품안전나라 I2570에서 제품보고번호로 연결했습니다. HACCP 자료에서 원재료와 알레르기 표시를 확인했습니다. 조회 대상은 1종입니다.</p>
+
+    <h3>흐리고 기울어진 합성 라벨을 읽은 결과</h3>
+    <div class="grid three ocr">
+      <figure><img src="images/ocr_label_blur_codex.jpg" alt="Codex가 합성 라벨에서 원문에 없는 성분을 출력한 결과"><figcaption><strong>Codex.</strong> ‘마늘분말’을 원문에 없는 ‘이소말토올리고당’으로 출력했습니다.</figcaption></figure>
+      <figure><img src="images/ocr_label_blur_google.jpg" alt="같은 합성 라벨의 Google Vision 글자 인식 출력"><figcaption>Google Vision 출력</figcaption></figure>
+      <figure><img src="images/ocr_label_blur_clova.jpg" alt="같은 합성 라벨의 CLOVA OCR 출력"><figcaption>CLOVA OCR 출력</figcaption></figure>
+    </div>
+    <p class="note gap">영어·일본어·중국어 간체·베트남어로 쉬운 설명을 생성했습니다. 더 많은 상품에서 원문과 대조해 성분 누락과 추가를 확인해야 합니다.</p>
+
+    <h3>포장 사진의 글자 읽기</h3>
+    <div class="grid ocr">
+      <figure><img src="images/ocr_05_google.jpg" alt="Google Vision으로 읽은 신라면 봉지 구성품 글자"><figcaption>Google Vision · 신라면 봉지 구성품</figcaption></figure>
+      <figure><img src="images/ocr_07_google.jpg" alt="Google Vision으로 읽은 빙그레 가공유 포장 글자"><figcaption>Google Vision · 빙그레 가공유</figcaption></figure>
+    </div>
+
+    <h3>Jev API로 지정한 상품 위치 찾기</h3>
+    <div class="grid three ocr">
+      <figure><img src="images/jev_00_shelf.jpg" alt="Jev API가 라면 진열대에서 찾은 신라면 컵 묶음 위치"><figcaption>신라면 컵 묶음</figcaption></figure>
+      <figure><img src="images/jev_05_shin_bag.jpg" alt="Jev API가 봉지라면 구성품에서 찾은 분말스프 위치"><figcaption>분말스프</figcaption></figure>
+      <figure><img src="images/jev_07_bingrae.jpg" alt="Jev API가 빙그레 가공유 사진에서 찾은 메론맛우유 위치"><figcaption>메론맛우유</figcaption></figure>
+    </div>
+    <p class="note gap">Jev 그림은 지정한 상품의 위치를 찾은 개별 사례입니다.</p>
+
+    <h3>식이 대조와 추천에서 남은 확인</h3>
+    <p>합성 라벨에서는 우유와 돼지고기를 찾았습니다. 빙그레 바나나맛 우유의 공식 원재료에 적힌 ‘원유’는 우유 성분으로 잡지 못했습니다. 우유 알레르기 조건의 추천 후보 2개는 최신 포장을 확인해야 합니다.</p>
+    <table class="gap" aria-label="식이 조건별 후보 30개 필터 실험">
+      <thead><tr><th scope="col">조건</th><th scope="col" class="number">전체</th><th scope="col" class="number">추천 후보</th><th scope="col" class="number">제외</th><th scope="col" class="number">보류</th></tr></thead>
+      <tbody>
+        <tr><td>우유 알레르기</td><td class="number">30</td><td class="number">2</td><td class="number">27</td><td class="number">1</td></tr>
+        <tr><td>비건</td><td class="number">30</td><td class="number">0</td><td class="number">30</td><td class="number">0</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sheet" aria-labelledby="seoul">
+    <p class="kicker">서울 관광 가치 · 다음 검증</p>
+    <h2 id="seoul">한강 미식 안내를 매장에서의 선택으로</h2>
+    <p>서울관광재단의 한강 미식 안내에서 한국 간편식을 발견하고, 매장에서 맛과 원재료를 확인해 직접 고르는 흐름을 제안합니다.</p>
+
+    <h3>관광객 조사에서 확인한 범위</h3>
+    <div class="grid charts">
+      <figure>
+        <img src="images/chart_muslim_visitors.png" alt="방한 무슬림 관광객 추정치. 2023년 약 80만, 2024년 약 104만, 2025년 약 122만 명">
+        <figcaption>2025년 방한 무슬림 관광객은 <strong>약 122만 명으로 추정</strong>됩니다. <a href="https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22316">추정치 보도</a></figcaption>
+      </figure>
+      <figure>
+        <img src="images/chart_ingredient_difficulty.png" alt="음식 성분을 정확히 알기 어려웠다는 응답. 말레이시아 78.4%, 인도네시아 68.5%, 사우디아라비아 63.9%">
+        <figcaption>2025년 잠재 방한여행객 조사 보도 재인용입니다. 문항이 식당과 포장식품을 구분했는지는 확인되지 않았습니다. <a href="https://www.traveltimes.co.kr/news/articleView.html?idxno=500055">설문 인용 보도</a></figcaption>
+      </figure>
+    </div>
+    <figure class="wide-chart">
+      <img src="images/chart_diet_complaints.png" alt="수집한 식이 제한 경험 35건의 유형별 집계. 한 건이 여러 유형에 포함될 수 있음">
+      <figcaption>수집한 35건 중 관광객 사례는 20건이며, 그중 포장식품·편의점 원재료 관련 사례는 <strong>3건</strong>입니다. 식당 불편이 더 많았습니다. 검색으로 모은 사례여서 발생률을 계산할 수 없습니다.</figcaption>
+    </figure>
+
+    <h3>본선 실행과 인수 준비</h3>
+    <div class="grid">
+      <div class="card"><p><strong>개발과 검증.</strong> 촬영부터 공식 자료 조회와 식이 경고까지 연결합니다. 바코드 표본을 늘리고 ‘원유’ 등 동의어와 최신 실물 포장을 대조합니다. 인기 표시는 판매 순위 출처와 집계 시점이 확인된 상품에 붙입니다.</p></div>
+      <div class="card"><p><strong>보안과 인수.</strong> API 키를 서버에서 관리하고, 사진 속 글자를 외부 입력으로 처리합니다. 재단이 자체 계정으로 재구축할 수 있도록 실행 매뉴얼과 외부 소프트웨어 목록(SBOM)을 준비할 계획입니다.</p></div>
+    </div>
+
+    <h3>그림 출처와 라이선스</h3>
+    <ul class="credits">
+      <li>국내 진열대 원본과 결과는 위키미디어 공용 「CU 원주단구2차점」 사진 연작(2020년)을 사용했습니다. <a href="https://commons.wikimedia.org/wiki/File:2020-03-25_21.07.56_CU_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC2%EC%B0%A8%EC%A0%90_%EA%B0%84%EC%8B%9D%EB%A5%98.jpg">원본 간식</a> · <a href="https://commons.wikimedia.org/wiki/File:2020-03-25_21.06.08_CU_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC2%EC%B0%A8%EC%A0%90_%EC%9D%8C%EB%A3%8C%EC%88%98.jpg">원본 음료</a> · <a href="https://commons.wikimedia.org/wiki/File:2020-03-10_19.59.12_CU_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC2%EC%B0%A8%EC%A0%90_%EA%BB%8C.jpg">원본 껌</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+      <li>중국 라면 진열대 정답·4분할·Jev 그림은 위키미디어 공용 「Instant noodles on a shelf 03」을 사용했습니다. <a href="https://commons.wikimedia.org/wiki/File:Instant_noodles_on_a_shelf_03.jpg">원본</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li>신라면 봉지 OCR·Jev 그림은 위키미디어 공용 K-foodie의 「신라면(봉지면) 구성품」을 사용했습니다. <a href="https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EB%9D%BC%EB%A9%B4(%EB%B4%89%EC%A7%80%EB%A9%B4)_%EA%B5%AC%EC%84%B1%ED%92%88.jpg">원본</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li>빙그레 가공유 OCR·Jev 그림은 위키미디어 공용 KOREA.NET의 「Binggrae Banana Flavored Milk 03」을 사용했습니다. <a href="https://commons.wikimedia.org/wiki/File:Binggrae_Banana_Flavored_Milk_03.jpg">원본</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li>사진에 상자와 글자를 덧그렸으며 결과 그림은 원본 라이선스를 따릅니다. 합성 라벨과 아키텍처는 팀 제작입니다. 차트 3개는 팀이 공개 자료를 집계해 만들었으며 상세 출처는 각 그림 하단에 있습니다.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
