@@ -7,7 +7,14 @@
 <style>
 /* Hallmark v2.0.0 | genre: editorial | shape: Long Document | direction: print portfolio | material: shelf trials and source figures | signature: snack shelf ground truth beside the four-tile result | action: view the shelf trial */
 /* Critique: keep the shelf comparison prominent and put the precision threshold beside the evidence. */
-/* Adaptation: A4 evidence sheets set the layout and copy length. The supplied references guide the design. Render and lint were not run under the text-only instruction. */
+/* Adaptation: A4 evidence sheets set the layout and copy length. */
+
+@font-face {
+  font-family: "KoPubBatang";
+  src: local("KoPubBatang Bold"), local("KoPubBatangBold");
+  font-weight: 700;
+}
+
 :root {
   --paper: #fff;
   --desk: #eeece7;
@@ -16,8 +23,8 @@
   --accent: #285649;
   --rule: #bfc8bf;
   --wash: #f1f4ef;
-  --font-body: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
-  --font-heading: Georgia, "Batang", "AppleMyungjo", serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --font-heading: "KoPubBatang", "NanumMyeongjo", "Batang", serif;
   --gutter: 4mm;
 }
 
@@ -25,16 +32,14 @@
 
 * { box-sizing: border-box; }
 
-html, body { overflow-x: clip; }
-
 body {
   margin: 0;
   background: var(--desk);
   color: var(--ink);
   font: 16px/1.65 var(--font-body);
+  line-break: strict;
   word-break: keep-all;
-  overflow-wrap: anywhere;
-  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
 }
 
 main { max-width: 210mm; margin-inline: auto; }
@@ -49,25 +54,27 @@ h1, h2, h3, p, figure, ul, ol, dl, dd { margin: 0; }
 
 h1, h2, h3 {
   min-width: 0;
-  overflow-wrap: break-word;
   color: var(--ink);
   font-weight: 700;
-  line-height: 1.25;
+  text-wrap: balance;
 }
 
-h1, h2 { font-family: var(--font-heading); }
+h1, h2 {
+  font-family: var(--font-heading);
+  letter-spacing: -.015em;
+}
 
-h1 { font-size: 46pt; line-height: 1.05; }
+h1 { font-size: 42pt; line-height: 1.12; }
 
-h2 { font-size: 22pt; }
+h2 { font-size: 23pt; line-height: 1.22; }
 
-h3 { margin-block: 5mm 1.7mm; font-size: 12pt; }
+h3 { margin-block: 5mm 1.7mm; font-size: 12pt; line-height: 1.35; }
 
 h1 + p, h2 + p, p + p { margin-top: 2mm; }
 
-.lead { font-size: 13pt; }
+.prose { max-width: 44em; max-width: 44ic; }
 
-.prose { max-width: 65ch; }
+.lead { max-width: 34em; font-size: 12.5pt; line-height: 1.52; }
 
 .meta, .note, figcaption, .credits { color: var(--muted); font-size: .875em; line-height: 1.5; }
 
@@ -83,7 +90,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   border-block: 1px solid var(--rule);
 }
 
-.evidence strong { margin-right: .25em; font: 700 22pt/1.15 var(--font-heading); }
+.evidence strong { margin-right: .25em; font: 700 21pt/1.2 var(--font-heading); }
 
 .pair, .triplet { display: grid; gap: var(--gutter); align-items: start; }
 
@@ -109,12 +116,15 @@ figcaption { margin-top: 1mm; }
 .ocr { --figure-height: 34mm; }
 .charts { --figure-height: 42mm; }
 .complaints { --figure-height: 44mm; max-width: 140mm; margin-top: 4mm; }
+.ui-row { --figure-height: 110mm; }
+.ui-row img { background: none; }
+.ui-row figcaption strong { display: block; color: var(--ink); }
 
 table {
   width: 100%;
   border-collapse: collapse;
-  font-size: .91em;
-  line-height: 1.45;
+  font-size: .92em;
+  line-height: 1.44;
 }
 
 th, td {
@@ -126,11 +136,11 @@ th, td {
 
 thead th { border-top: 1px solid var(--rule); background: var(--wash); }
 
-tbody th { font-weight: 600; }
+tbody th { font-weight: 500; }
 
 .status { width: 27mm; }
 
-.num { text-align: right; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 .flow { padding-left: 5mm; }
 .flow li + li { margin-top: 1.5mm; }
@@ -148,13 +158,14 @@ p, li { orphans: 2; widows: 2; }
   h2 { font-size: 19pt; }
   .triplet { grid-template-columns: minmax(0, 1fr); }
   .triplet img { height: 52mm; }
+  .ui-row { grid-template-columns: minmax(0, 1fr); }
+  .ui-row img { width: auto; max-width: 100%; height: auto; margin-inline: auto; }
   .status { width: auto; }
   th, td { padding-inline: 1mm; }
 }
 
 @media print {
-  html, body { overflow-x: clip; }
-  body { background: var(--paper); font-size: 10.5pt; line-height: 1.55; }
+  body { background: var(--paper); font-size: 10pt; line-height: 1.6; }
   main { max-width: none; }
   .sheet {
     margin: 0;
@@ -163,8 +174,13 @@ p, li { orphans: 2; widows: 2; }
     page-break-after: always;
   }
   .sheet:last-child { break-after: auto; page-break-after: auto; }
-  .sheet:nth-child(3) figcaption { line-height: 1.35; }
-  .credits { font-size: .78em; line-height: 1.35; }
+  h3 { margin-block: 3.4mm 1.4mm; font-size: 11.5pt; }
+  th, td { padding-block: 1.15mm; }
+  .num { white-space: nowrap; }
+  .meta, .note { font-size: 8.6pt; line-height: 1.48; }
+  figcaption { font-size: 8.6pt; line-height: 1.44; }
+  .credits { font-size: 8.1pt; line-height: 1.43; }
+  .ui-row { --figure-height: 92mm; }
 }
 </style>
 </head>
@@ -174,7 +190,7 @@ p, li { orphans: 2; widows: 2; }
     <header>
       <h1 id="title">K-Food Lens</h1>
       <p class="lead prose">서울을 찾은 관광객이 진열대 사진으로 한국 간편식의 맛을 알아보고, 원재료를 자신의 식이 조건과 대조하는 모바일 웹입니다.</p>
-      <p><a href="#shelves">진열대 시험 결과 보기</a></p>
+      <p><a href="#shelves">진열대 시험 결과 보기</a> · <a href="#ui-flow">사용자 화면 시안 보기</a></p>
       <p class="meta">2026 서울관광 프롬프톤 Track 1 예선 포트폴리오</p>
     </header>
 
@@ -234,6 +250,68 @@ p, li { orphans: 2; widows: 2; }
       <figcaption>AI는 확인된 상품 정보와 식이 판정 근거를 쉽게 설명하고 선택한 언어로 옮깁니다.</figcaption>
     </figure>
     <p class="prose spaced">오기와 K-Food Label도 포장식품 성분을 보여 줍니다. K-Food Lens는 진열대 사진 한 장에서 여러 상품의 맛과 경고를 함께 보고, 여행 일정에 맞춰 간편식을 고르는 흐름을 제안합니다. <a href="https://gapjigi.com/scan/en/">오기</a>, <a href="https://kfoodlabel.com/about/">K-Food Label</a></p>
+  </section>
+
+  <section class="sheet" aria-labelledby="ui-flow">
+    <h2 id="ui-flow">사용자 화면 시안 · 언어 선택부터 맞춤 추천까지</h2>
+    <p class="note">영어를 선택한 390px 모바일 시안입니다. 화면에 ‘Sample data’로 표시한 상품·원재료·순위·날짜·판정 근거는 모두 예시입니다. 실제 촬영, 상품 식별, 번역, 바코드 조회, 서버, API 호출은 구현 범위에서 제외했습니다. 저장소에는 화면 캡처만 포함합니다.</p>
+
+    <div class="pair ui-row figure-row spaced">
+      <figure>
+        <img src="images/ui_01_language.png" alt="English와 한국어를 고를 수 있는 첫 실행 언어 선택 화면">
+        <figcaption><strong>1. 영어 선택</strong>English를 고릅니다. 한국어도 선택할 수 있고, 다른 언어는 준비 중으로 표시됩니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_02_explore.png" alt="한강 피크닉 테마, 맞춤 추천 안내, 예시 인기 상품이 있는 둘러보기 화면">
+        <figcaption><strong>2. 둘러보기</strong>‘A Han River picnic’ 테마와 예시 판매 순위·집계일을 살펴보고 맞춤 추천으로 이동합니다.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pair ui-row figure-row">
+      <figure>
+        <img src="images/ui_03_tailored.png" alt="맞춤 추천 질문에서 알레르기와 우유를 선택한 화면">
+        <figcaption><strong>3. 우유 알레르기 선택</strong>방문 장소와 피할 맛은 건너뛸 수 있습니다. 알레르기를 고른 뒤 우유를 선택합니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_04_recommendations.png" alt="우유 알레르기 조건의 예시 추천 두 개와 근거 펼치기 화면">
+        <figcaption><strong>4. 추천 근거 확인</strong>예시 추천 두 개를 보고 각 후보의 근거를 펼칩니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sheet" aria-labelledby="ui-scan">
+    <h2 id="ui-scan">사용자 화면 시안 · 진열대 결과와 다음 행동</h2>
+    <p class="note">예시 장면에서 일치 상품과 경고를 확인하고 대안으로 이동합니다. 촬영 화면에서 원재료 부족과 일치 없음도 각각 선택할 수 있습니다.</p>
+
+    <div class="triplet ui-row figure-row spaced">
+      <figure>
+        <img src="images/ui_05_scan.png" alt="정상, 원재료 부족, 일치 없음 장면을 고르는 진열대 촬영 시안">
+        <figcaption><strong>5. 진열대 장면 선택</strong>정상 예시를 고릅니다. 원재료 부족과 일치 없음도 선택할 수 있으며, 바코드 안내를 바로 열 수 있습니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_06_results.png" alt="일치 상품 네 개의 우유 성분, 정보 부족, 혼입 가능성 및 경고 없는 표시를 보여 주는 결과">
+        <figcaption><strong>6. 결과에서 경고 확인</strong>일치 상품 4개를 봅니다. 바나나우유는 우유 성분, 라면은 정보 부족, 와사비 완두는 우유 혼입 가능성을 표시합니다. 주먹밥에는 경고가 표시되지 않습니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_07_alternatives.png" alt="진열대 결과에서 대안 보기로 이동한 화면">
+        <figcaption><strong>7. 대안 보기</strong>결과에서 대안 보기를 눌러 예시 추천을 확인합니다.</figcaption>
+      </figure>
+    </div>
+
+    <div class="triplet ui-row figure-row">
+      <figure>
+        <img src="images/ui_08_results_held.png" alt="분말스프 원재료 정보가 부족해 직원 확인을 안내하는 결과">
+        <figcaption><strong>8. 원재료 정보가 부족하면 직원에게 확인</strong>촬영 화면에서 원재료 부족 예시를 고르면 분말스프 원재료를 직원에게 확인하라는 안내가 나옵니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_09_results_empty.png" alt="일치 상품 없이 재촬영과 바코드 안내 버튼이 표시된 결과">
+        <figcaption><strong>9. 일치 상품이 없으면 재촬영 또는 바코드 안내</strong>일치 없음 예시에서는 다시 찍거나 바코드 안내를 열 수 있습니다.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ui_10_barcode.png" alt="개별 상품의 바코드를 찍는 방법을 보여 주는 안내 화면">
+        <figcaption><strong>10. 개별 바코드 촬영 안내 확인</strong>촬영 화면이나 결과 화면에서 바코드 안내를 열고 개별 상품의 바코드 촬영 방법을 확인합니다.</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section class="sheet" aria-labelledby="shelves">
