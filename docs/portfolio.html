@@ -111,7 +111,7 @@ img {
 figcaption { margin-top: 1mm; }
 
 .cover-pair { --figure-height: 61mm; }
-.architecture { --figure-height: 67mm; }
+.architecture { --figure-height: 80mm; }
 .shelf-pair { --figure-height: 31mm; }
 .ocr { --figure-height: 34mm; }
 .charts { --figure-height: 42mm; }
@@ -225,7 +225,7 @@ p, li { orphans: 2; widows: 2; }
 
   <section class="sheet" aria-labelledby="experience">
     <h2 id="experience">한국 간편식을 발견하고 고르는 과정</h2>
-    <p class="prose">둘러보기에서는 얼음컵에 부어 마시는 바나나우유와 불닭 삼각김밥처럼 SNS에서 화제가 된 먹거리와 조합을 예시 배너로 소개합니다. 냉동 고구마 피자와 한국 군대 간식으로 알려진 슈넬치킨도 한국의 일상 식문화를 발견하는 상품 예시입니다.</p>
+    <p class="prose">둘러보기에서는 간편식과 음식 조합을 소개할 계획입니다. 바나나 헤이즐넛 라테는 배너에서 메뉴 상세로 이동해 구성 상품과 원재료를 살펴보는 흐름을 보여 주기 위한 시안 예시입니다.</p>
 
     <h3>관광객이 보는 화면</h3>
     <table aria-label="계획한 모바일 화면">
@@ -256,7 +256,7 @@ p, li { orphans: 2; widows: 2; }
 
   <section class="sheet" aria-labelledby="ui-flow">
     <h2 id="ui-flow">사용자 화면 시안 · 언어 선택부터 맞춤 추천까지</h2>
-    <p class="note">영어를 선택한 390px 모바일 시안입니다. 상품·원재료·식이 판정·맵기·근거 유형·추천 후보와 순서는 모두 미검증 예시입니다. 초록색 칸의 빗금 불꽃은 맵지 않음을 뜻합니다. 매운 단계는 노랑·주황·빨강·진보라 순으로 불꽃 1·2·3·4개를 표시합니다. 맵기 근거가 부족한 상품에는 정보 부족 문구를 표시합니다. 실제 촬영, 상품 식별, 번역, 바코드 조회, 서버, API 호출은 시안의 구현 범위에서 제외했습니다. 저장소에는 화면 캡처만 포함합니다.</p>
+    <p class="note">영어를 선택한 390px 모바일 시안입니다. 상품·원재료·식이 판정·맵기·근거 유형·추천 후보와 순서는 모두 미검증 예시입니다. 초록색 칸의 빗금 불꽃은 맵지 않음을 뜻합니다. 맵기가 높아질수록 불꽃은 1·2·3·4개로 늘고, 색은 노랑·주황·빨강·진한 빨강 순으로 더 붉어집니다. 맵기 근거가 부족한 상품에는 정보 부족 문구를 표시합니다. 실제 촬영, 상품 식별, 번역, 바코드 조회, 서버, API 호출은 시안의 구현 범위에서 제외했습니다. 저장소에는 화면 캡처만 포함합니다.</p>
 
     <div class="pair ui-row figure-row spaced">
       <figure>
@@ -264,8 +264,8 @@ p, li { orphans: 2; widows: 2; }
         <figcaption><strong>1. 영어 선택</strong>English를 고릅니다. 한국어도 선택할 수 있고, 다른 언어는 준비 중으로 표시됩니다.</figcaption>
       </figure>
       <figure>
-        <img src="images/ui_02_explore.png" alt="바나나 헤이즐넛 라테 배너, 맞춤 추천 안내, 냉동 고구마 피자와 슈넬치킨 카드가 있는 둘러보기 화면">
-        <figcaption><strong>2. 둘러보기</strong>Featured picks의 바나나 헤이즐넛 라테 배너와 맞춤 추천 안내가 보입니다. 냉동 고구마 피자는 예시 맵기 불꽃을, 슈넬치킨은 식이 판정과 맵기 정보 부족을 표시합니다.</figcaption>
+        <img src="images/ui_02_explore.png" alt="간편식 조합 예시 배너와 맞춤 추천 안내가 있는 둘러보기 화면">
+        <figcaption><strong>2. 둘러보기</strong>Featured picks의 바나나 헤이즐넛 라테 예시 배너와 맞춤 추천 안내가 보입니다.</figcaption>
       </figure>
     </div>
 
@@ -346,7 +346,7 @@ p, li { orphans: 2; widows: 2; }
         <tr><th scope="row">상품 식별</th><td>내부 상품 ID, 바코드, 제품보고번호, 제조사, 상품명, 맛·용량</td></tr>
         <tr><th scope="row">식이 판정 근거</th><td>원재료 원문과 확인된 복합원재료 하위 성분, 알레르기·혼입 표시, 할랄 인증 근거, 누락 항목, 항목별 출처와 확인일</td></tr>
         <tr><th scope="row">추천 속성</th><td>상품군, 먹는 용도, 맛 태그, 맵기 단계 또는 정보 없음, 맛·맵기 근거와 출처</td></tr>
-        <tr><th scope="row">음식 조합</th><td>조합명과 구성 상품 ID, 소개 출처. SNS 조합은 소개 콘텐츠로 활용합니다.</td></tr>
+        <tr><th scope="row">음식 조합</th><td>조합명과 구성 상품 ID, 소개 출처. 출처를 확인한 조합을 소개 콘텐츠로 활용할 계획입니다.</td></tr>
       </tbody>
     </table>
     <p class="prose spaced">바코드와 제품보고번호로 공식 자료를 연결하고, 최신 실물 포장과 대조해 판매 포장 단위로 검수할 계획입니다.</p>

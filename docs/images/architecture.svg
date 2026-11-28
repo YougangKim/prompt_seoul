@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="794" viewBox="0 0 440 794" role="img" aria-labelledby="title desc" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title id="title">K-Food Lens 서비스 아키텍처</title>
+  <desc id="desc">모바일 웹에서 진열장 사진이나 개별 바코드로 상품을 찾고, 선택한 언어와 취향, 식이 조건을 반영한다. 식별한 상품의 공식 식품 자료를 사용자 조건과 대조한다. 사진 결과에는 식이 경고를 표시하고, 제한 성분이 확인되거나 필수 정보가 부족한 상품은 맞춤 추천에서 제외한다.</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#54738b"/>
+    </marker>
+  </defs>
+
+  <rect width="440" height="794" rx="16" fill="#f5f8fb"/>
+  <text x="220" y="41" text-anchor="middle" font-size="22" font-weight="700" fill="#142a3e">K-Food Lens 서비스 아키텍처</text>
+
+  <g fill="none" stroke="#54738b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M220 113V126H117V138" marker-end="url(#arrow)"/>
+    <path d="M220 126H323V138" marker-end="url(#arrow)"/>
+    <path d="M117 278V302" marker-end="url(#arrow)"/>
+    <path d="M117 416V430H220V442" marker-end="url(#arrow)"/>
+    <path d="M323 278V430H220"/>
+    <path d="M220 539V564" marker-end="url(#arrow)"/>
+    <path d="M220 666V690" marker-end="url(#arrow)"/>
+  </g>
+
+  <g stroke-width="1.2">
+    <rect x="20" y="63" width="400" height="50" rx="10" fill="#e7f1fb" stroke="#aac5dc"/>
+    <rect x="20" y="140" width="194" height="138" rx="10" fill="#fff" stroke="#bfd0df"/>
+    <rect x="226" y="140" width="194" height="138" rx="10" fill="#fff" stroke="#bfd0df"/>
+    <rect x="20" y="304" width="194" height="112" rx="10" fill="#fff" stroke="#bfd0df"/>
+    <rect x="20" y="444" width="400" height="95" rx="10" fill="#fff8ea" stroke="#dec597"/>
+    <rect x="20" y="566" width="400" height="100" rx="10" fill="#fff" stroke="#bfd0df"/>
+    <rect x="20" y="692" width="400" height="83" rx="10" fill="#e8f5f1" stroke="#a7cdbf"/>
+  </g>
+
+  <g text-anchor="middle" font-size="17" font-weight="700" fill="#142a3e">
+    <text x="220" y="94">관광객 모바일 웹</text>
+    <text x="117" y="165">상품 식별</text>
+    <text x="323" y="165">맞춤 프로필</text>
+    <text x="117" y="329">공식 식품 정보 조회</text>
+    <text x="220" y="469">식이 조건 검증</text>
+    <text x="220" y="591">맞춤 추천</text>
+    <text x="220" y="717">다국어 AI 미식 컨시어지</text>
+  </g>
+
+  <g text-anchor="middle" font-size="14.5" fill="#243c50">
+    <text x="117" y="186">
+      <tspan x="117">진열장 사진에서 영역 탐지</tspan>
+      <tspan x="117" dy="18">이미지 검색으로 후보 찾기</tspan>
+      <tspan x="117" dy="18">OCR로 상품명·맛 대조</tspan>
+      <tspan x="117" dy="18">개별 상품은 바코드 조회</tspan>
+      <tspan x="117" dy="18">미식별 시 재촬영 안내</tspan>
+    </text>
+    <text x="323" y="186">
+      <tspan x="323">사용 언어 선택</tspan>
+      <tspan x="323" dy="18">맛·맵기 선호 입력</tspan>
+      <tspan x="323" dy="18">비건·할랄·알레르기 선택</tspan>
+      <tspan x="323" dy="18">선택한 식이 조건 추가 질문</tspan>
+    </text>
+    <text x="117" y="350">
+      <tspan x="117">HACCP 포장표기 API 우선</tspan>
+      <tspan x="117" dy="18">제조사 자료·포장 표시 확인</tspan>
+      <tspan x="117" dy="18">공식 할랄 인증 자료 확인</tspan>
+    </text>
+    <text x="220" y="490">
+      <tspan x="220">동일 상품의 원재료·인증 정보와 사용자 조건 대조</tspan>
+      <tspan x="220" dy="18">제한 성분 확인 경고와 필수 정보 부족 경고를 구분</tspan>
+      <tspan x="220" dy="18">필수 정보가 부족하면 식이 판단 보류</tspan>
+    </text>
+    <text x="220" y="612">
+      <tspan x="220">제한 성분이 확인되거나 필수 정보가 부족하면 제외</tspan>
+      <tspan x="220" dy="18">맛 선호로 순위 결정 · 맵기는 검증 범위에서 반영</tspan>
+      <tspan x="220" dy="18">조건에 맞는 대체 상품·음식 조합 제안</tspan>
+    </text>
+    <text x="220" y="738">
+      <tspan x="220">사진 결과에 식별된 상품의 이름·맛·식이 경고 표시</tspan>
+      <tspan x="220" dy="18">선택한 언어로 원재료 설명·맞춤 추천 제공</tspan>
+    </text>
+  </g>
+</svg>
